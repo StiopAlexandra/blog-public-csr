@@ -116,7 +116,6 @@ export const PostsPage = () => {
                   src={p.coverImage.url}
                   alt={p.coverImage.name ?? "Cover"}
                   className="h-48 w-full object-cover"
-                  loading="lazy"
                 />
               ) : (
                 <div className="h-48 w-full bg-gray-100" />
